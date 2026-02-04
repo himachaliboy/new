@@ -1,0 +1,24 @@
+.head{
+  background-color:  red;
+}
+.nav{
+  display: flex;
+  background-color: aliceblue;
+  border: 1px solid black;
+  justify-content: space-between;
+}
+
+
+.right>ul{
+  list-style-type: none;
+  display: flex
+
+}
+.right>ul>li{
+  margin-right: 25px;
+}
+.card>img{
+  height: 300px;
+  width: 250px;
+  border: 1px solid black;
+}
